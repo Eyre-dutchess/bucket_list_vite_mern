@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+input,
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+        -webkit-box-shadow: 0 0 50px rgba(23, 92, 0, 0) inset !important;
+        background-color: transparent !important;
+        /* background-clip: text; */
+        outline: none !important;
+        padding:0.1em  0.5em;
+        width: 100%;
+        color: white;
+        }
+
+
+.edit-btn,
+.del-btn{
+        cursor: pointer;
+        border: 1px solid currentColor;
+        padding: 2px;
+        border-radius: 5px;
+}
+.add-btn{
+        cursor: pointer;
+        padding: 2px;  
+        border-radius: 100%;
+}
+button:hover,
+.edit-btn:hover,
+.del-btn:hover{
+        transition: all 100ms ease-in-out;
+        border: none;
+        color: white;
+        box-shadow: 2px 2px 3px 0 currentColor;
+}
